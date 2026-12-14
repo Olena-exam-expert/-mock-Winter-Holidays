@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>НМТ: Свята і традиції</title>
+<meta name="claude:search" content="Інтерактивний тренувальний тест у форматі НМТ з англійської на тему свят і традицій: шість завдань (adverts, multiple choice, multiple matching, gap fill, лексика, граматика). Учень проходить тест із таймером, сторінка фіксує виходи з вкладки, спроби копіювання й вставки та видає звіт із кодом перевірки для вчителя. Зимове оформлення з падаючим снігом у рожево-синіх кольорах.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Shantell+Sans:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--navy:#0B1956;--pink:#f2afc5;--sage:#9dad97;--purple:#a862ba;--pale:#e6ecf0;
+--bg:light-dark(#fdf2f6,#0a1238);--card:light-dark(#ffffff,#131f52);--ink:light-dark(#0B1956,#eef1fb);
+--muted:light-dark(#55608c,#aab3d6);--line:light-dark(#ecd5df,#26346e);--soft:light-dark(#fbe3ec,#1c2a66);
+--ok:light-dark(#4f7a48,#b9ccb3);--okbg:light-dark(#e3ecdf,#24402b);--bad:light-dark(#b8325d,#ff9dbb);--badbg:light-dark(#fbe0e8,#4a1f35);--accent:light-dark(#a862ba,#d39be0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Shantell Sans",Montserrat,sans-serif;line-height:1.1;margin:0}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px;position:relative;z-index:1}
+.hidden{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#snow{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+#snow i{position:absolute;top:-30px;color:var(--pink);opacity:.55;font-style:normal;animation:fall linear infinite}
+:root[data-theme=dark] #snow i,:root:not([data-theme=light]) #snow i{color:light-dark(var(--pink),#ffffff)}
+@keyframes fall{to{transform:translateY(110vh) rotate(300deg)}}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 14px #0b195633}
+.garland{height:16px;display:flex;justify-content:space-between;padding:0 6px;background:linear-gradient(#0B1956,#0B1956)}
+.garland b{width:9px;height:12px;border-radius:50% 50% 45% 45%;margin-top:3px;animation:tw 2.4s ease-in-out infinite}
+.garland b:nth-child(4n+1){background:#f2afc5}.garland b:nth-child(4n+2){background:#9dad97;animation-delay:.6s}
+.garland b:nth-child(4n+3){background:#ffe08a;animation-delay:1.2s}.garland b:nth-child(4n){background:#d39be0;animation-delay:1.8s}
+@keyframes tw{50%{opacity:.35}}
+.hbar{display:flex;align-items:center;gap:12px;padding:8px 16px 10px;max-width:1000px;margin:0 auto}
+.hbar img{width:46px;height:46px;border-radius:50%;flex:none}
+.htitle{flex:1}.htitle h1{font-size:20px}.htitle small{color:#f2afc5;font-size:13px}
+#timer{background:var(--pink);color:#0B1956;font-weight:800;font-size:20px;padding:6px 14px;border-radius:999px;font-variant-numeric:tabular-nums;flex:none}
+#timer.low{background:#ff5c8a;color:#fff;animation:tw 1s infinite}
+#flags{font-size:12px;color:#ffd5e3;flex:none;text-align:right;line-height:1.3}
+</style>
+<div id="snow" aria-hidden="true"></div>
+<header>
+  <div class="garland" aria-hidden="true" id="garland"></div>
+  <div class="hbar">
+    <img src="https://drive.google.com/file/d/1vHxncAeX3CoGA2HXMJSRhnmvxC2JtNDY/view?usp=drive_link" alt="Логотип каналу @english_nmt25">
+    <div class="htitle"><h1>НМТ · Свята і традиції</h1><small>@english_nmt25 · англійська мова</small></div>
+    <div id="flags" class="hidden"></div>
+    <div id="timer" class="hidden">60:00</div>
+  </div>
+</header>
+
+<style>
+#start{padding-top:28px;padding-bottom:60px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:start}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.hero h2{font-size:clamp(32px,6vw,48px);margin-bottom:12px}
+.hero h2 span{color:var(--accent)}
+.lead{color:var(--muted);margin:0 0 18px}
+.plan{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.plan li{display:flex;gap:10px;align-items:center;background:var(--soft);border-radius:12px;padding:8px 12px;font-size:15px}
+.plan b{background:var(--navy);color:#fff;border-radius:8px;padding:1px 8px;font-size:13px;flex:none}
+:root[data-theme=dark] .plan b{background:var(--pink);color:#0B1956}
+.rules h3{font-size:22px;margin-bottom:10px}
+.rules ul{padding-left:20px;margin:0 0 16px}.rules li{margin:4px 0;font-size:15px}
+label.f{display:block;font-weight:700;margin-bottom:6px}
+input[type=text],textarea{width:100%;font:16px Montserrat,sans-serif;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+input:focus,textarea:focus,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn{background:var(--navy);color:#fff;border:0;border-radius:999px;padding:13px 26px;font-weight:800;min-height:48px}
+:root[data-theme=dark] .btn{background:var(--pink);color:#0B1956}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn.pink{background:var(--pink);color:#0B1956}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.agree{display:flex;gap:10px;align-items:flex-start;margin:14px 0 18px;font-size:14px;color:var(--muted)}
+.agree input{width:20px;height:20px;flex:none;margin-top:2px}
+details.teacher{margin-top:22px}
+details.teacher summary{cursor:pointer;font-weight:700;color:var(--accent)}
+#vres{margin-top:10px;font-weight:700}
+</style>
+<main id="start" class="wrap">
+  <div class="card hidden" id="resume" style="margin-bottom:18px;border:2px solid var(--accent)">
+    <p id="rtext" style="margin:0 0 10px;font-weight:700"></p>
+    <button class="btn pink" id="rgo">Продовжити тест</button>
+    <span style="margin-left:10px;color:var(--muted);font-size:14px">Або введіть ім'я нижче, щоб почати нову спробу.</span>
+  </div>
+  <div class="hero">
+    <div class="card">
+      <h2>Зимовий тренажер <span>НМТ</span></h2>
+      <p class="lead">Повний варіант у форматі НМТ з англійської: читання та використання мови. 32 завдання, 60 хвилин.</p>
+      <ul class="plan">
+        <li><b>Т1</b> Adverts: 1–5</li>
+        <li><b>Т2</b> Origins of Christmas: 6–10</li>
+        <li><b>Т3</b> Winter Festivals: 11–16</li>
+        <li><b>Т4</b> St. Valentine's Day: 17–22</li>
+        <li><b>Т5</b> New Year Resolutions: 23–27</li>
+        <li><b>Т6</b> The Valentine's Day Backlash: 28–32</li>
+      </ul>
+    </div>
+    <div class="card rules">
+      <h3>Правила</h3>
+      <ul>
+        <li>Таймер стартує після натискання «Почати» і не зупиняється при перезавантаженні.</li>
+        <li>Коли час вийде, відповіді надсилаються автоматично.</li>
+        <li>Сторінка фіксує виходи з вкладки, втрату фокусу, копіювання, вставку та гарячі клавіші.</li>
+        <li>Після <b>5 виходів</b> зі сторінки тест завершується автоматично.</li>
+        <li>У кінці ви отримаєте звіт із кодом перевірки: скопіюйте його й надішліть учителю.</li>
+      </ul>
+      <label class="f" for="sname">Ваше ім'я та прізвище</label>
+      <input type="text" id="sname" autocomplete="name" maxlength="60" placeholder="Напр. Олена Коваль">
+      <label class="agree"><input type="checkbox" id="agree"> Я виконую тест самостійно, без словників, перекладачів і сторонньої допомоги.</label>
+      <button class="btn" id="go" disabled>Почати тест</button>
+      <details class="teacher">
+        <summary>Для вчителя: перевірити звіт учня</summary>
+        <p style="font-size:14px;color:var(--muted)">Вставте повний текст звіту, який надіслав учень. Якщо в ньому щось змінили, код не збіжеться.</p>
+        <textarea id="vtext" rows="6" aria-label="Текст звіту"></textarea>
+        <div style="margin-top:10px"><button class="btn alt" id="vbtn">Перевірити</button></div>
+        <div id="vres" role="status"></div>
+        <div style="margin-top:10px"><button class="btn pink" id="vopen">Відкрити тест учня</button></div>
+      </details>
+    </div>
+  </div>
+</main>
+
+<style>
+#test{padding-top:18px;padding-bottom:90px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x mandatory}
+.tabs button{flex:none;scroll-snap-align:start;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:8px 14px;font-weight:700;min-height:44px;font-size:14px}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+:root[data-theme=dark] .tabs button[aria-selected=true]{background:var(--pink);color:#0B1956;border-color:var(--pink)}
+.tabs .cnt{display:block;font-size:11px;font-weight:600;opacity:.8}
+.task h2{font-size:28px;margin:6px 0 4px}
+.instr{background:var(--soft);border-left:5px solid var(--accent);border-radius:12px;padding:10px 14px;margin:10px 0 16px;font-size:15px}
+.passage{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin-bottom:16px;user-select:none;-webkit-user-select:none}
+.passage h3{font-size:21px;margin-bottom:8px}
+.passage p{margin:0 0 10px}
+.gap{display:inline-block;min-width:54px;text-align:center;background:var(--pink);color:#0B1956;border-radius:8px;padding:0 6px;font-weight:800;font-size:14px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:12px;user-select:none;-webkit-user-select:none}
+.q .stem{font-weight:700;margin-bottom:8px}
+.opts{display:grid;gap:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;border:2px solid var(--line);background:transparent;color:var(--ink);border-radius:12px;padding:9px 12px;min-height:44px}
+.opt b{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font-size:13px}
+.opt[aria-pressed=true]{border-color:var(--navy);background:var(--soft)}
+.opt[aria-pressed=true] b{background:var(--navy);color:#fff}
+:root[data-theme=dark] .opt[aria-pressed=true]{border-color:var(--pink)}
+:root[data-theme=dark] .opt[aria-pressed=true] b{background:var(--pink);color:#0B1956}
+.letters{display:flex;flex-wrap:wrap;gap:6px}
+.letters button{width:44px;height:44px;border-radius:12px;border:2px solid var(--line);background:transparent;color:var(--ink);font-weight:800}
+.letters button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+:root[data-theme=dark] .letters button[aria-pressed=true]{background:var(--pink);color:#0B1956;border-color:var(--pink)}
+.gap.sel{display:inline-flex;align-items:center;gap:6px;padding:2px 4px 2px 8px;margin:2px 0;max-width:100%}
+.gap.sel label{font-weight:800}
+.gap.sel select{font:600 14px Montserrat,sans-serif;color:#0B1956;background:#fff;border:2px solid #0B1956;border-radius:8px;padding:4px 6px;max-width:min(300px,68vw);min-height:34px;cursor:pointer;field-sizing:content}
+.gap.sel.ok{background:var(--okbg)}.gap.sel.bad{background:var(--badbg)}
+.ad .zoom.noimg{aspect-ratio:4/5;display:grid;place-items:center;background:var(--soft);border-radius:10px;padding:12px;font-size:13px;color:var(--bad);text-align:center}
+.ad .zoom.noimg img{display:none}.ad .zoom.noimg::after{content:attr(data-msg)}
+.optlist{background:var(--card);border:2px dashed var(--accent);border-radius:16px;padding:12px 16px;margin-bottom:16px}
+.optlist div{margin:4px 0;font-size:15px}.optlist b{color:var(--accent);margin-right:6px}
+.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin-bottom:16px}
+.ad{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px}
+.ad button.zoom{border:0;padding:0;background:none;display:block;width:100%}
+.ad img{width:100%;border-radius:10px;display:block;aspect-ratio:4/5;object-fit:cover}
+.ad .num{font-weight:800;margin:8px 0 6px}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:18px;flex-wrap:wrap}
+.q.res-ok{border-color:var(--ok);background:var(--okbg)}.q.res-bad{border-color:var(--bad);background:var(--badbg)}
+.fb{margin-top:8px;font-size:14px;font-weight:700}
+.opt.correct{border-color:var(--ok)!important}.opt.correct b{background:var(--ok)!important;color:#fff!important}
+.opt.wrong{border-color:var(--bad)!important}.opt.wrong b{background:var(--bad)!important;color:#fff!important}
+.letters button.correct{border-color:var(--ok)!important;background:var(--ok)!important;color:#fff!important}
+.letters button.wrong{border-color:var(--bad)!important;background:var(--bad)!important;color:#fff!important}
+</style>
+<main id="test" class="wrap hidden">
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div id="taskbox"></div>
+</main>
+
+<style>
+#result{padding-top:24px;padding-bottom:80px}
+.score{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px}
+@media(max-width:760px){.score{grid-template-columns:minmax(0,1fr)}}
+.big{font-family:"Shantell Sans",sans-serif;font-size:72px;font-weight:700;line-height:1}
+.big small{font-size:28px;color:var(--muted)}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:44px minmax(0,1fr) 54px;gap:10px;align-items:center;font-size:14px;font-weight:700}
+.bar .t{height:14px;border-radius:999px;background:var(--soft);overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--accent);border-radius:999px}
+.integ{margin-top:18px}
+.badge{display:inline-block;padding:6px 14px;border-radius:999px;font-weight:800}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.warn{background:#fff1c7;color:#7a5b00}.badge.bad{background:var(--badbg);color:var(--bad)}
+.log{max-height:220px;overflow:auto;background:var(--soft);border-radius:12px;padding:10px 14px;font-size:14px;margin-top:10px}
+.log div{padding:2px 0}
+pre#report{white-space:pre-wrap;background:var(--soft);border-radius:12px;padding:12px;font-size:13px;max-height:260px;overflow:auto}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.tview{margin-bottom:22px}
+@media print{#snow,header,.tabs,.noprint{display:none!important}body{background:#fff}.task{break-before:page}.q,.ad,.passage{break-inside:avoid}.log{max-height:none}}
+</style>
+<main id="result" class="wrap hidden">
+  <div class="score">
+    <div class="card">
+      <div style="color:var(--muted);font-weight:700" id="rname"></div>
+      <div class="big" id="rscore">0<small>/32</small></div>
+      <div style="margin-top:6px;color:var(--muted)" id="rtime"></div>
+      <div class="integ"><span class="badge" id="rbadge"></span></div>
+    </div>
+    <div class="card"><h3 style="font-size:22px;margin-bottom:12px">Результат за завданнями</h3><div class="bars" id="rbars"></div></div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <h3 style="font-size:22px">Журнал доброчесності</h3>
+    <div class="log" id="rlog"></div>
+    <h3 style="font-size:22px;margin-top:18px">Звіт для вчителя</h3>
+    <p style="margin:6px 0;color:var(--muted);font-size:14px">Скопіюйте звіт і надішліть його вчителеві. Не редагуйте текст, інакше код перевірки не збіжеться.</p>
+    <pre id="report"></pre>
+    <div class="row"><button class="btn pink" id="copy">Скопіювати звіт</button><button class="btn alt" id="review">Переглянути відповіді</button><button class="btn alt" id="again">Пройти знову</button></div>
+    <div id="copied" role="status" style="margin-top:8px;font-weight:700"></div>
+  </div>
+</main>
+
+<style>
+.modal{position:fixed;inset:0;background:#0b1956cc;z-index:50;display:grid;place-items:center;padding:16px}
+.modal .box{background:var(--card);color:var(--ink);border-radius:22px;padding:22px;max-width:520px;width:100%;max-height:90vh;overflow:auto}
+.modal h3{font-size:24px;margin-bottom:8px}
+.modal img{width:100%;border-radius:12px}
+.modal .imgbox{max-width:560px}
+#warnbox h3{color:var(--bad)}
+</style>
+<div class="modal hidden" id="warn" role="alertdialog" aria-modal="true"><div class="box" id="warnbox"><h3>Увага!</h3><p id="warntext"></p><button class="btn" id="warnok">Повернутися до тесту</button></div></div>
+<div class="modal hidden" id="confirm" role="dialog" aria-modal="true"><div class="box"><h3 id="ctitle">Завершити тест?</h3><p id="ctext"></p><div class="row"><button class="btn" id="cyes">Так, завершити</button><button class="btn alt" id="cno">Продовжити</button></div></div></div>
+<div class="modal hidden" id="zoom" role="dialog" aria-modal="true"><div class="box imgbox"><img id="zimg" alt=""><div class="row"><button class="btn alt" id="zclose">Закрити</button></div></div></div>
+
+<script>
+{
+/* ================= DATA ================= */
+const L8="ABCDEFGH".split("");
+const TASKS=[
+{id:"t1",short:"Т1",title:"Task 1 · Holiday Ads",type:"ads",from:1,
+ instr:"Прочитайте adverts (1–5). Визначте, що дозволяє зробити кожне з них (A–H). Три варіанти зайві. Натисніть на картинку, щоб збільшити.",
+ stem:"This advertisement allows you to ________.",
+ options:["exchange presents with your colleagues","purchase gifts made by local craftspeople","see in the new year on the water","attend a performance by professional musicians","make a seasonal treat with your family","help children who might not receive presents","sing festive songs in front of an audience","compete in a winter sports event"],
+ items:[{img:"https://drive.google.com/file/d/1_N2WpPYY-U7pY4mNj4m8FOz4_LAuCMwA/view?usp=drive_link",alt:"Winter Wonderland Market",key:"B"},{img:"https://drive.google.com/file/d/1vDZFqCZy_hJ7E764PILUvaJayYB6NLG2/view?usp=drive_link",alt:"Gingerbread House Workshop",key:"E"},{img:"https://drive.google.com/file/d/1oqZ04NJxQMHtk74nzd43ENVCOS44mrCB/view?usp=drive_link",alt:"Midnight on the River",key:"C"},{img:"https://drive.google.com/file/d/1AFwOEejz1weBqir9_PwhfJwi8B3ZHFRs/view?usp=drive_link",alt:"Secret Santa for Little Patients",key:"F"},{img:"https://drive.google.com/file/d/1cDA7CMqn-iN9EcIgBEIVleB2fjfaHP45/view?usp=drive_link",alt:"Join the Community Carol Choir",key:"G"}]},
+{id:"t2",short:"Т2",title:"Task 2 · The Origins of Christmas",type:"mc",from:6,
+ instr:"Прочитайте текст. Для кожного завдання (6–10) виберіть правильну відповідь (A–D).",
+ passage:{h:"The Origins of Christmas",p:[
+ "<b>A</b> Mid-winter has long been a season of celebration. Long before the birth of Jesus, early Europeans held festivals in the darkest days of winter, celebrating light and the return of longer days. In Scandinavia, the Norse celebrated Yule from the winter solstice on December 21 through early January. Families brought home large logs and burned them, feasting until the logs turned to ash – sometimes for as long as 12 days. Across Europe, late December was also practical for feasting, as farmers slaughtered cattle they could not feed through winter, and freshly fermented beer and wine were finally ready to drink.",
+ "<b>B</b> In ancient Rome, Saturnalia – a festival dedicated to Saturn, the god of agriculture – was celebrated in the week leading up to the winter solstice and lasted for a month. It was a time of indulgence and freedom: enslaved people were temporarily freed, social rules were reversed, and schools and businesses closed for the celebrations.",
+ "<b>C</b> In early Christianity, Easter – not Christmas – was the main holiday. Jesus' birth was not celebrated at first, and the Bible gives no date for it. In the fourth century, church leaders decided to introduce a festival to celebrate Jesus' birth. Pope Julius I chose December 25, likely to absorb traditions from pagan winter festivals like Saturnalia and make Christianity more familiar to converts. By placing the holiday at the same time as existing solstice festivals, the church increased the likelihood that people would adopt it, though it became harder to control how it was celebrated.",
+ "<b>D</b> Puritan settlers in America held strict beliefs about anything they considered excessive or immoral. From 1659 to 1681, Christmas celebrations were outlawed in Boston, and anyone showing Christmas spirit was fined. In contrast, the Jamestown settlement celebrated without issues.",
+ "<b>E</b> In the 19th century, Americans began reshaping Christmas into a peaceful, family-centered holiday. Writer Washington Irving played a major role by publishing stories that depicted an idyllic English Christmas, where rich and poor celebrated together. Although his book described traditions that did not actually exist, it inspired a new vision of the holiday based on harmony and generosity."]},
+ qs:[
+ {s:"According to paragraph A, late December was a practical time for feasting because",o:["the Norse believed feasts made the days longer.","food and drink were available in plenty at that time.","Yule logs could only be burned in winter.","farmers had no work to do until spring."],key:"B"},
+ {s:"What made Saturnalia unusual, according to paragraph B?",o:["It was the only festival devoted to farming.","It lasted exactly one week.","The usual social order was turned upside down for a while.","Enslaved people were freed for good."],key:"C"},
+ {s:"Why did Pope Julius I most likely choose December 25?",o:["The Bible names it as the day Jesus was born.","Easter had already lost its importance.","Saturnalia had been banned by the church.","It made the new faith easier for pagans to accept."],key:"D"},
+ {s:"What does paragraph D suggest about early American settlers?",o:["Attitudes towards Christmas depended on the community.","All Puritan colonies celebrated Christmas quietly.","Christmas was banned in Jamestown for over twenty years.","Fines were only given to church leaders."],key:"A"},
+ {s:"What is said about Washington Irving's stories?",o:["They accurately described old English customs.","They were mainly written for wealthy readers.","They shaped an idealised image of the holiday.","They encouraged people to celebrate in a noisy way."],key:"C"}]},
+{id:"t3",short:"Т3",title:"Task 3 · Winter Festivals",type:"mm",from:11,
+ instr:"Прочитайте тексти (11–16) та твердження (A–H). Визначте, до якого фестивалю належить кожне твердження. Два твердження зайві.",
+ head:"Which festival…?",
+ options:["displays spectacular contemporary visual aesthetics","requires effort to reach a breathtaking viewpoint","remains busy even in the freezing conditions","honours a historic artwork tradition","is known for a calm atmosphere far from major tourist spots","makes visitors even more impressed after nightfall","offers large-scale sculptures that survive unfavourable weather","includes a dramatic ritual involving fire"],
+ items:[
+ {h:"Harbin Ice and Snow Festival, China",t:"Every January, Harbin transforms into a frozen wonderland, with enormous ice palaces, illuminated sculptures, and entire streets carved from blocks of river ice. The city becomes a glowing playground where visitors can wander through crystal towers and colourful ice slides. Even at –20°C, crowds fill the festival grounds because the artistry is too impressive to miss. The structures stay visually striking throughout the long, harsh winter.",key:"C"},
+ {h:"Up Helly Aa Fire Festival, Scotland",t:"Held in the Shetland Islands, this celebration is known for its scenic torch-lit procession. Volunteers dressed as Viking warriors walk through the town carrying flaming torches, ending the night by burning a handmade wooden longship. The event honours Norse local community spirit, mixing tradition, performance, and powerful visuals that stay with you long after the flames disappear.",key:"H"},
+ {h:"Quebec Winter Carnival, Canada",t:"Quebec's famous winter festival features ice canoe races, snow sculptures, night parades, and a lively mascot named Bonhomme. The city's freezing temperatures don't stop people from joining in; in fact, the cold adds to the charm. One of the festival's highlights is a snow staircase leading up to a viewing platform – those who climb it are rewarded with a sweeping look over the carnival grounds.",key:"B"},
+ {h:"Sapporo Snow Festival, Japan",t:"What began as a small snow statue display has grown into a world-famous event in Hokkaido's capital. Massive figures carved from snow and ice fill Odori Park, from animals to historical buildings to characters from Japanese contemporary culture. Many sculptures are several storeys tall, and spotlights allow visitors to enjoy them even more after dark. Even in heavy snowfall, the displays remain spectacular, attracting millions of people.",key:"F"},
+ {h:"Amsterdam Light Festival, Netherlands",t:"Each winter, Amsterdam's canals become an open-air museum of glowing artworks. International artists create installations using LEDs, lasers, and projections, all reflected on the water and bridges. Visitors can follow a walking route or take a boat tour to see the works from different angles. The festival highlights creativity and innovation in design, giving the city a radiant, modern look.",key:"A"},
+ {h:"Lake Louise Ice Magic Festival, Canada",t:"Set in the Rocky Mountains, this festival showcases ice carving at its finest. Artists from around the world sculpt delicate figures, arches, and displays from crystal-clear lake ice. The frozen lake and snow-covered peaks create a breathtaking backdrop. Located away from major towns, the area stays peaceful, offering visitors a quiet retreat from busy ski resorts.",key:"E"}]},
+{id:"t4",short:"Т4",title:"Task 4 · St. Valentine's Day",type:"gaps8",from:17,
+ instr:"Прочитайте текст. Заповніть пропуски (17–22) частинами речень (A–H). Дві частини зайві.",
+ passage:{h:"St. Valentine's Day",p:[
+ "The history of the St. Valentine's Day celebrations appears to have its roots in a pagan fertility festival known as Lupercalia. Celebrated in ancient Rome, {17} with leather whips to improve their fertility.",
+ "Like many of the old pagan festivals, the early Christian Church {18}. In the two centuries that followed the death of Christ, at least two separate accounts record how early Christian martyrs, all apparently called Valentine, met with their ends on 14th February.",
+ "The first real association of St. Valentine's Day with romantic love {19}. Dating from 1382, Chaucer celebrated the engagement of King Richard II via a poem describing how birds choose their mates. By 1601, the day appears to have been an established tradition, {20}.",
+ "The modern tradition was truly transformed by the Penny Post, {21}. This 1840 innovation allowed for the mass production of cards with pre-prepared verses. Today, the celebrations have reached a global scale {22}."]},
+ options:["as William Shakespeare makes mention of it in the play Hamlet","the festival involved people running through the streets spanking young women","which first linked the date to the mating rituals of birds","that encouraged people to share their feelings without revealing their identity","appears to have hijacked the celebrations and rebranded them","derives from the literature of Geoffrey Chaucer","with approximately 1 billion cards being sent worldwide each year","which made the sending of anonymous cards affordable to ordinary folk"],
+ keys:["B","E","F","A","H","G"]},
+{id:"t5",short:"Т5",title:"Task 5 · Why Your New Year Resolutions Fail",type:"gaps4",from:23,
+ instr:"Прочитайте текст. Для кожного пропуску (23–27) виберіть правильний варіант (A–D).",
+ passage:{h:"Why Your New Year Resolutions Fail",p:[
+ "At the end of the year, it often feels like the {23} of a long season. Many people set out to change their routines, set up new habits, and {24} more time for themselves. They set goals that seem realistic at first, but unexpected problems can {25}. Doubt may set in when results are slow, and some people are {26} to set off in a completely different direction.",
+ "However, progress usually depends on how we react. If we calmly {27} completing small steps every day, change becomes possible. Students preparing for their finals know this well: they set priorities, set limits on distractions, and set reminders to stay on track. Even when plans do not work, we can reset expectations and set ourselves up for a fresh start."]},
+ gapText:{25:"___ them ___"},
+ qs:[
+ {o:["final","finals","finale","finish"],key:"C"},
+ {o:["take off","keep up","put away","set aside"],key:"D"},
+ {o:["bring … down","set … back","knock … out","push … forward"],key:"B"},
+ {o:["seduced","attracted","appealed","tempted"],key:"D"},
+ {o:["switch from","move past","pull off","set about"],key:"D"}]},
+{id:"t6",short:"Т6",title:"Task 6 · The Valentine's Day Backlash",type:"gaps4",from:28,
+ instr:"Прочитайте текст. Для кожного пропуску (28–32) виберіть правильний варіант (A–D).",
+ passage:{h:"The Valentine's Day Backlash",p:[
+ "While millions embrace the sea of red roses and heart-shaped chocolates, a significant number of people find the holiday {28} off-putting. For many, the primary grievance is the {29} of the event; they feel that genuine affection is being hijacked by corporate interests. Critics argue that being pressured into {30} expensive dinners or gifts can actually diminish the sincerity of a relationship. Furthermore, the holiday is often called out for being {31} exclusive, as it tends to overlook those who are single or have recently experienced a breakup. For these individuals, the constant {32} of \"perfect\" romance in the media can lead to feelings of isolation rather than love."]},
+ qs:[
+ {o:["deep","wide","deeply","widely"],key:"C"},
+ {o:["commercialize","commercial","commercially","commercialization"],key:"D"},
+ {o:["purchase","purchasing","purchased","purchases"],key:"B"},
+ {o:["narrow","narrowly","narrowing","narrowingly"],key:"B"},
+ {o:["portrayal","portraying","portray","portraits"],key:"A"}]}
+];
+const TOTAL_MIN=60, MAX_EXITS=5, SALT="exspace-nmt-xmas-26", KEYSTORE="nmt_xmas_v3";
+
+/* build flat key list */
+const KEYS={};
+for(const t of TASKS){
+  if(t.type==="ads"||t.type==="mm") t.items.forEach((it,i)=>KEYS[t.from+i]=it.key);
+  if(t.type==="mc"||t.type==="gaps4") t.qs.forEach((q,i)=>KEYS[t.from+i]=q.key);
+  if(t.type==="gaps8") t.keys.forEach((k,i)=>KEYS[t.from+i]=k);
+}
+TASKS.forEach((t,i)=>{const next=TASKS[i+1]?TASKS[i+1].from:33;t.to=next-1;t.n=next-t.from});
+const NQ=32;
+/* Google Drive links -> direct image links */
+const imgUrl=u=>{const m=String(u).match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:export=\w+&)?id=|thumbnail\?id=)([\w-]+)/);return m?"https://lh3.googleusercontent.com/d/"+m[1]:u};
+{const lg=document.querySelector(".hbar img");if(lg){lg.referrerPolicy="no-referrer";lg.src=imgUrl(lg.getAttribute("src"))}}
+
+/* ================= STATE ================= */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let S=null, cur=0, reviewing=false, timerId=null, hiddenAt=0, blurAt=0, TEACHER=false;
+const save=()=>{if(TEACHER)return;try{localStorage.setItem(KEYSTORE,JSON.stringify(S))}catch(e){}};
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEYSTORE)||"null")}catch(e){return null}};
+const fmt=ms=>{ms=Math.max(0,ms);const m=Math.floor(ms/60000),s=Math.floor(ms%60000/1000);return String(m).padStart(2,"0")+":"+String(s).padStart(2,"0")};
+const clock=t=>new Date(t).toLocaleTimeString("uk-UA",{hour:"2-digit",minute:"2-digit",second:"2-digit"});
+
+function log(kind,text){
+  if(!S||S.done) return;
+  S.events.push({t:Date.now(),k:kind,x:text});
+  S.c[kind]=(S.c[kind]||0)+1;
+  save(); flags();
+}
+function flags(){
+  const f=$("#flags"); if(!S){f.classList.add("hidden");return}
+  f.classList.remove("hidden");
+  f.innerHTML="Виходи: "+(S.c.exit||0)+"/"+MAX_EXITS+"<br>Порушення: "+((S.c.copy||0)+(S.c.paste||0)+(S.c.keys||0)+(S.c.menu||0));
+}
+function warn(text){$("#warntext").textContent=text;$("#warn").classList.remove("hidden")}
+
+/* ================= SNOW + GARLAND ================= */
+{
+  const g=$("#garland");g.innerHTML="<b></b>".repeat(40);
+  const sn=$("#snow");let h="";
+  for(let i=0;i<34;i++){const l=Math.random()*100,d=8+Math.random()*12,dl=-Math.random()*20,sz=10+Math.random()*16;
+    h+=`<i style="left:${l}%;animation-duration:${d}s;animation-delay:${dl}s;font-size:${sz}px">❄</i>`}
+  sn.innerHTML=h;
+}
+
+/* ================= START ================= */
+const nameIn=$("#sname"),agree=$("#agree"),go=$("#go");
+const chk=()=>go.disabled=!(nameIn.value.trim().length>=2&&agree.checked);
+nameIn.addEventListener("input",chk);agree.addEventListener("change",chk);
+go.addEventListener("click",()=>{
+  S={name:nameIn.value.trim(),start:Date.now(),end:null,ans:{},events:[],c:{},done:false,fs:false};
+  save();enterFS();begin();
+});
+function enterFS(){
+  const el=document.documentElement;
+  try{const p=el.requestFullscreen&&el.requestFullscreen();if(p&&p.then)p.then(()=>{S.fs=true;save()}).catch(()=>{})}catch(e){}
+}
+function begin(){
+  $("#start").classList.add("hidden");$("#result").classList.add("hidden");$("#test").classList.remove("hidden");
+  $("#timer").classList.remove("hidden");flags();renderTabs();renderTask();tick();
+  clearInterval(timerId);timerId=setInterval(tick,1000);
+}
+function tick(){
+  if(!S||S.done) return;
+  const left=S.start+TOTAL_MIN*60000-Date.now();
+  const t=$("#timer");t.textContent=fmt(left);t.classList.toggle("low",left<5*60000);
+  if(left<=0){finish("Час вийшов")}
+}
+
+/* ================= RENDER TEST ================= */
+const answered=t=>{let n=0;for(let q=t.from;q<=t.to;q++)if(S.ans[q])n++;return n};
+function renderTabs(){
+  $("#tabs").innerHTML=TASKS.map((t,i)=>`<button role="tab" aria-selected="${i===cur}" data-i="${i}">${t.short}<span class="cnt">${reviewing?"":answered(t)+"/"+t.n}</span></button>`).join("")+
+   (reviewing?"":`<button data-fin="1" style="border-color:var(--accent)">Завершити</button>`);
+}
+function letterBtns(q,letters){
+  return `<div class="letters" role="group" aria-label="Відповідь ${q}">`+letters.map(L=>`<button data-q="${q}" data-a="${L}" aria-pressed="${S.ans[q]===L}" class="${mark(q,L)}">${L}</button>`).join("")+`</div>`;
+}
+function mark(q,L){if(!reviewing)return "";if(KEYS[q]===L)return "correct";if(S.ans[q]===L)return "wrong";return ""}
+function optBtns(q,opts){
+  return `<div class="opts">`+opts.map((o,i)=>{const L=L8[i];return `<button class="opt ${mark(q,L)}" data-q="${q}" data-a="${L}" aria-pressed="${S.ans[q]===L}"><b>${L}</b><span>${esc(o)}</span></button>`}).join("")+`</div>`;
+}
+function qwrap(q,inner){
+  const cls=reviewing?(S.ans[q]===KEYS[q]?"res-ok":"res-bad"):"";
+  const fb=reviewing?`<div class="fb">${S.ans[q]===KEYS[q]?"✓ Правильно":"✗ Ваша відповідь: "+(S.ans[q]||"—")+" · правильна: "+KEYS[q]}</div>`:"";
+  return `<div class="q ${cls}" id="q${q}">${inner}${fb}</div>`;
+}
+function gapOpts(t,n){
+  if(t.type==="gaps8") return t.options.map((o,i)=>[L8[i],L8[i]+" — "+o]);
+  if(t.type==="gaps4") return t.qs[n-t.from].o.map((o,i)=>[L8[i],L8[i]+") "+o]);
+  return null;
+}
+function gapSel(t,n){
+  const ops=gapOpts(t,n),gt=(t.gapText||{})[n];
+  if(!ops) return `<span class="gap">(${n}) ${gt||"_____"}</span>`;
+  const st=reviewing?(S.ans[n]===KEYS[n]?" ok":" bad"):"";
+  return `<span class="gap sel${st}"><label for="g${n}">(${n})</label><select id="g${n}" data-q="${n}" ${reviewing||S.done?"disabled":""}>`+
+    `<option value="">${gt?esc(gt):"оберіть…"}</option>`+ops.map(([L,txt])=>`<option value="${L}" ${S.ans[n]===L?"selected":""}>${esc(txt)}</option>`).join("")+`</select></span>`;
+}
+function passageHTML(t){
+  return `<div class="passage"><h3>${esc(t.passage.h)}</h3>`+t.passage.p.map(p=>"<p>"+p.replace(/\{(\d+)\}/g,(m,n)=>gapSel(t,+n))+"</p>").join("")+`</div>`;
+}
+function syncQ(q){
+  document.querySelectorAll(`#taskbox button[data-q="${q}"]`).forEach(x=>x.setAttribute("aria-pressed",S.ans[q]===x.dataset.a));
+  const sel=document.getElementById("g"+q);if(sel)sel.value=S.ans[q]||"";
+  renderTabs();
+}
+function renderTask(){
+  $("#taskbox").innerHTML=taskHTML(cur,true);
+  imgFallback();
+}
+function imgFallback(){
+  $("#taskbox").querySelectorAll(".ad img").forEach(im=>im.addEventListener("error",()=>{const z=im.closest(".zoom");z.classList.add("noimg");z.dataset.msg="Картинка не завантажилась. Перевірте, що файл у Google Drive відкритий для всіх, хто має посилання."}));
+}
+function taskHTML(ti,withNav){
+  const t=TASKS[ti];let h=`<section class="task"><h2>${esc(t.title)}</h2><div class="instr">${esc(t.instr)}</div>`;
+  const optList=(opts)=>`<div class="optlist">${t.head?`<div style="font-weight:800">${esc(t.head)}</div>`:""}${opts.map((o,i)=>`<div><b>${L8[i]}</b>${esc(o)}</div>`).join("")}</div>`;
+  if(t.type==="ads"){
+    h+=`<div class="instr" style="border-color:var(--pink)"><b>${esc(t.stem)}</b></div>`+optList(t.options)+`<div class="ads">`+
+      t.items.map((it,i)=>{const q=t.from+i;return `<div class="ad ${reviewing?(S.ans[q]===KEYS[q]?"q res-ok":"q res-bad"):""}" id="q${q}"><button class="zoom" data-img="${imgUrl(it.img)}" data-alt="${esc(it.alt)}" aria-label="Збільшити Adverts ${q}"><img src="${imgUrl(it.img)}" referrerpolicy="no-referrer" alt="Adverts ${q}: ${esc(it.alt)}" loading="lazy"></button><div class="num">${q}.</div>${letterBtns(q,L8)}${reviewing?`<div class="fb">${S.ans[q]===KEYS[q]?"✓":"✗ "+(S.ans[q]||"—")+" → "+KEYS[q]}</div>`:""}</div>`}).join("")+`</div>`;
+  }
+  if(t.type==="mc"){
+    h+=passageHTML(t)+t.qs.map((x,i)=>{const q=t.from+i;return qwrap(q,`<div class="stem">${q}. ${esc(x.s)}</div>`+optBtns(q,x.o))}).join("");
+  }
+  if(t.type==="mm"){
+    h+=`<div class="instr" style="border-color:var(--pink)"><b>${esc(t.head)}</b></div>`+t.items.map((it,i)=>{const q=t.from+i;return qwrap(q,`<div class="passage" style="border:0;padding:0;margin:0 0 10px;background:none"><h3>${q}. ${esc(it.h)}</h3><p>${esc(it.t)}</p></div>`+optBtns(q,t.options))}).join("");
+  }
+  if(t.type==="gaps8"){
+    h+=passageHTML(t)+optList(t.options)+t.keys.map((k,i)=>{const q=t.from+i;return qwrap(q,`<div class="stem">Пропуск (${q})</div>`+letterBtns(q,L8))}).join("");
+  }
+  if(t.type==="gaps4"){
+    h+=passageHTML(t)+t.qs.map((x,i)=>{const q=t.from+i;return qwrap(q,`<div class="stem">${q}.</div>`+optBtns(q,x.o))}).join("");
+  }
+  if(withNav) h+=`<div class="nav"><button class="btn alt" data-prev="1" ${cur===0?"disabled":""}>← Назад</button>`+
+     (cur<TASKS.length-1?`<button class="btn" data-next="1">Далі →</button>`:(reviewing?`<button class="btn" data-back="1">До результату</button>`:`<button class="btn pink" data-fin="1">Завершити тест</button>`))+`</div>`;
+  return h+`</section>`;
+}
+$("#tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.fin){askFinish();return}
+  cur=+b.dataset.i;renderTabs();renderTask();window.scrollTo({top:0})});
+$("#taskbox").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.img){$("#zimg").src=b.dataset.img;$("#zimg").alt=b.dataset.alt;$("#zoom").classList.remove("hidden");return}
+  if(b.dataset.prev){cur--;renderTabs();renderTask();window.scrollTo({top:0});return}
+  if(b.dataset.next){cur++;renderTabs();renderTask();window.scrollTo({top:0});return}
+  if(b.dataset.back){showResult();return}
+  if(b.dataset.fin){askFinish();return}
+  if(b.dataset.q&&!reviewing&&!S.done){
+    const q=+b.dataset.q;S.ans[q]=S.ans[q]===b.dataset.a?undefined:b.dataset.a;if(!S.ans[q])delete S.ans[q];save();
+    syncQ(q);
+  }
+});
+$("#taskbox").addEventListener("change",e=>{
+  const sel=e.target.closest("select[data-q]");if(!sel||reviewing||S.done)return;
+  const q=+sel.dataset.q;if(sel.value)S.ans[q]=sel.value;else delete S.ans[q];save();syncQ(q);
+});
+$("#zclose").addEventListener("click",()=>$("#zoom").classList.add("hidden"));
+$("#zoom").addEventListener("click",e=>{if(e.target.id==="zoom")$("#zoom").classList.add("hidden")});
+
+/* ================= FINISH ================= */
+function askFinish(){
+  const miss=[];for(let q=1;q<=NQ;q++)if(!S.ans[q])miss.push(q);
+  $("#ctext").textContent=miss.length?`Без відповіді залишилось ${miss.length} завд.: ${miss.join(", ")}. Після завершення змінити відповіді не можна.`:"Ви відповіли на всі 32 завдання. Після завершення змінити відповіді не можна.";
+  $("#confirm").classList.remove("hidden");
+}
+$("#cno").addEventListener("click",()=>$("#confirm").classList.add("hidden"));
+$("#cyes").addEventListener("click",()=>{$("#confirm").classList.add("hidden");finish("Учень завершив тест")});
+function finish(reason){
+  if(S.done)return;
+  S.events.push({t:Date.now(),k:"end",x:reason});
+  S.done=true;S.end=Date.now();save();clearInterval(timerId);
+  try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}
+  showResult();
+}
+function scoreOf(){let tot=0;const per=TASKS.map(t=>{let n=0;for(let q=t.from;q<=t.to;q++)if(S.ans[q]===KEYS[q])n++;tot+=n;return n});return {tot,per}}
+function verdict(){
+  const c=S.c,away=awayTotal();
+  const hard=(c.copy||0)+(c.paste||0)+(c.keys||0)+(c.menu||0);
+  if((c.exit||0)===0&&hard===0&&(c.blur||0)<=1&&!(c.reload)) return ["ok","Доброчесно ✓"];
+  if((c.exit||0)<=1&&away<15000&&hard<=1) return ["warn","Є зауваження"];
+  return ["bad","Можливе порушення"];
+}
+function awayTotal(){return S.events.filter(e=>e.k==="exit").reduce((a,e)=>a+(e.ms||0),0)}
+const norm=s=>s.replace(/\s+/g," ").trim();
+function hash(str){str=norm(str);let h1=0x811c9dc5,h2=0x1234567;for(let i=0;i<str.length;i++){const c=str.charCodeAt(i);h1=Math.imul(h1^c,16777619)>>>0;h2=Math.imul(h2^c,2246822519)>>>0;h2=(h2<<13|h2>>>19)>>>0}
+  return ((h1^h2)>>>0).toString(36).toUpperCase().padStart(7,"0").slice(-7)+((h1+h2)>>>0).toString(36).toUpperCase().slice(-3)}
+function reportText(){
+  const {tot,per}=scoreOf(),[,v]=verdict(),c=S.c;
+  const used=fmt(Math.min(S.end,S.start+TOTAL_MIN*60000)-S.start);
+  const ansLine=Array.from({length:NQ},(_,i)=>(i+1)+(S.ans[i+1]||"-")).join(" ");
+  const lines=["НМТ-тренажер «Свята і традиції» | @english_nmt25",
+   "Учень: "+S.name,
+   "Дата: "+new Date(S.start).toLocaleDateString("uk-UA")+" "+clock(S.start),
+   "Витрачено часу: "+used+" з "+TOTAL_MIN+":00",
+   "Бал: "+tot+"/"+NQ+" ("+TASKS.map((t,i)=>t.short+" "+per[i]+"/"+t.n).join(", ")+")",
+   "Доброчесність: "+v,
+   "Виходів зі сторінки: "+(c.exit||0)+" (разом "+Math.round(awayTotal()/1000)+" с)",
+   "Втрата фокусу вікна: "+(c.blur||0),
+   "Копіювання/вставка/меню: "+((c.copy||0)+(c.paste||0)+(c.menu||0)),
+   "Заборонені клавіші: "+(c.keys||0),
+   "Перезавантаження сторінки: "+(c.reload||0),
+   "Вихід з повноекранного режиму: "+(c.fs||0),
+   "Журнал:",...(S.events.length?S.events.map(e=>"- "+clock(e.t)+" "+e.x):["- немає"]),
+   "Детально за завданнями (✓ правильно, ✗ помилка, у дужках правильна відповідь):",
+   ...TASKS.map((t,i)=>{const it=[];for(let q=t.from;q<=t.to;q++){const a=S.ans[q]||"—";it.push(q+" "+a+(a===KEYS[q]?" ✓":" ✗("+KEYS[q]+")"))}return t.short+" "+per[i]+"/"+t.n+": "+it.join(", ")}),
+   "Відповіді: "+ansLine];
+  const body=lines.join("\n");
+  return body+"\nКод перевірки: "+hash(SALT+body);
+}
+function showResult(){
+  reviewing=false;
+  $("#test").classList.add("hidden");$("#start").classList.add("hidden");$("#result").classList.remove("hidden");
+  $("#timer").classList.add("hidden");$("#flags").classList.add("hidden");
+  const {tot,per}=scoreOf(),[vc,vt]=verdict();
+  $("#rname").textContent=S.name;
+  $("#rscore").innerHTML=tot+"<small>/"+NQ+"</small>";
+  $("#rtime").textContent="Витрачено часу: "+fmt(Math.min(S.end,S.start+TOTAL_MIN*60000)-S.start);
+  const b=$("#rbadge");b.className="badge "+vc;b.textContent=vt;
+  $("#rbars").innerHTML=TASKS.map((t,i)=>`<div class="bar"><span>${t.short}</span><span class="t"><i style="width:${per[i]/t.n*100}%"></i></span><span>${per[i]}/${t.n}</span></div>`).join("");
+  const lg=$("#rlog");lg.innerHTML="";
+  if(!S.events.length){lg.textContent="Подій не зафіксовано."}
+  S.events.forEach(e=>{const d=document.createElement("div");d.textContent=clock(e.t)+" · "+e.x;lg.appendChild(d)});
+  $("#report").textContent=reportText();
+  window.scrollTo({top:0});
+}
+$("#copy").addEventListener("click",()=>{
+  const t=$("#report").textContent;
+  const ok=()=>$("#copied").textContent="Звіт скопійовано. Надішліть його вчителеві.";
+  try{navigator.clipboard.writeText(t).then(ok).catch(fallback)}catch(e){fallback()}
+  function fallback(){const r=document.createRange();r.selectNodeContents($("#report"));const s=getSelection();s.removeAllRanges();s.addRange(r);
+    $("#copied").textContent="Текст виділено: натисніть Ctrl+C (або «Копіювати» на телефоні)."}
+});
+$("#review").addEventListener("click",()=>{reviewing=true;cur=0;$("#result").classList.add("hidden");$("#test").classList.remove("hidden");renderTabs();renderTask();window.scrollTo({top:0})});
+$("#again").addEventListener("click",()=>{
+  $("#ctitle").textContent="Пройти тест знову?";$("#ctext").textContent="Поточний результат буде стерто з цього пристрою. Спершу скопіюйте звіт, якщо ще не надіслали його.";
+  $("#confirm").classList.remove("hidden");
+  $("#cyes").onclick=()=>{try{localStorage.removeItem(KEYSTORE)}catch(e){}S=null;cur=0;reviewing=false;$("#confirm").classList.add("hidden");
+    $("#ctitle").textContent="Завершити тест?";$("#cyes").onclick=null;$("#result").classList.add("hidden");$("#start").classList.remove("hidden");flags();window.scrollTo({top:0})};
+});
+
+/* ================= TEACHER VERIFY ================= */
+$("#vbtn").addEventListener("click",()=>{
+  const raw=$("#vtext").value.replace(/\r/g,"").trim();const m=raw.match(/\nКод перевірки: ([A-Z0-9]+)\s*$/);
+  const out=$("#vres");
+  if(!m){out.style.color="var(--bad)";out.textContent="У тексті немає рядка «Код перевірки». Попросіть учня скопіювати звіт повністю.";return}
+  const body=raw.slice(0,m.index);
+  if(hash(SALT+body)===m[1]){out.style.color="var(--ok)";out.textContent="✓ Код збігається: звіт не змінювали."}
+  else{out.style.color="var(--bad)";out.textContent="✗ Код не збігається: звіт редагували або скопіювали не повністю."}
+});
+
+/* ================= TEACHER VIEW ================= */
+function parseReport(raw){
+  const m=raw.match(/Відповіді:\s*([^\n]+)/);if(!m)return null;
+  const ans={};for(const tok of m[1].trim().split(/\s+/)){const x=tok.match(/^(\d+)([A-H])$/);if(x)ans[+x[1]]=x[2]}
+  const nm=(raw.match(/Учень:\s*([^\n]+)/)||[])[1]||"Учень";
+  const jr=raw.split("\n").filter(l=>/^\s*-\s*\d{1,2}:\d{2}/.test(l)).map(l=>l.replace(/^\s*-\s*/,""));
+  const integ=(raw.match(/Доброчесність:\s*([^\n]+)/)||[])[1]||"";
+  const date=(raw.match(/Дата:\s*([^\n]+)/)||[])[1]||"";
+  const used=(raw.match(/Витрачено часу:\s*([^\n]+)/)||[])[1]||"";
+  return {ans,nm,jr,integ,date,used};
+}
+$("#vopen").addEventListener("click",()=>{
+  const raw=$("#vtext").value.replace(/\r/g,"").trim();const out=$("#vres");
+  const r=parseReport(raw);
+  if(!r){out.style.color="var(--bad)";out.textContent="Не знайшла рядок «Відповіді» у звіті. Вставте звіт повністю.";return}
+  const mm=raw.match(/\nКод перевірки: ([A-Z0-9]+)\s*$/);
+  const okCode=mm&&hash(SALT+raw.slice(0,mm.index))===mm[1];
+  TEACHER=true;reviewing=true;
+  S={name:r.nm,ans:r.ans,events:[],c:{},done:true,start:0,end:0};
+  const {tot,per}=scoreOf();
+  const bars=TASKS.map((t,i)=>`<div class="bar"><span>${t.short}</span><span class="t"><i style="width:${per[i]/t.n*100}%"></i></span><span>${per[i]}/${t.n}</span></div>`).join("");
+  const log=r.jr.length?r.jr.map(x=>`<div>${esc(x)}</div>`).join(""):"<div>Подій не зафіксовано.</div>";
+  const head=`<div class="card tview"><div class="row" style="margin:0 0 10px;justify-content:space-between;align-items:center">
+    <h2 style="font-size:28px;margin:0">Тест учня: ${esc(r.nm)}</h2>
+    <div class="row noprint" style="margin:0"><button class="btn pink" id="tprint">Друкувати / зберегти PDF</button><button class="btn alt" id="tclose">Закрити перегляд</button></div></div>
+    <div style="color:var(--muted);font-size:14px">${esc(r.date)} · Витрачено часу: ${esc(r.used)} · Доброчесність: ${esc(r.integ)} · ${okCode?"✓ код перевірки збігається":"⚠ код перевірки не збігається або відсутній"}</div>
+    <div class="big" style="margin:12px 0">${tot}<small>/${NQ}</small></div><div class="bars">${bars}</div>
+    <h3 style="font-size:20px;margin:16px 0 0">Журнал доброчесності</h3><div class="log">${log}</div></div>`;
+  $("#taskbox").innerHTML=head+TASKS.map((t,i)=>taskHTML(i,false)).join("");imgFallback();
+  $("#tabs").innerHTML="";$("#start").classList.add("hidden");$("#result").classList.add("hidden");$("#test").classList.remove("hidden");
+  $("#tprint").addEventListener("click",()=>{try{window.print()}catch(e){}});
+  $("#tclose").addEventListener("click",()=>{TEACHER=false;reviewing=false;S=null;$("#test").classList.add("hidden");$("#start").classList.remove("hidden");window.scrollTo({top:0})});
+  window.scrollTo({top:0});
+});
+
+/* ================= MONITORING ================= */
+const active=()=>S&&!S.done&&!$("#test").classList.contains("hidden");
+document.addEventListener("visibilitychange",()=>{
+  if(!active())return;
+  if(document.hidden){hiddenAt=Date.now()}
+  else if(hiddenAt){const ms=Date.now()-hiddenAt;hiddenAt=0;
+    S.events.push({t:Date.now(),k:"exit",x:"Вихід зі сторінки ("+Math.round(ms/1000)+" с)",ms});S.c.exit=(S.c.exit||0)+1;save();flags();
+    if(S.c.exit>=MAX_EXITS){finish("Автозавершення: "+MAX_EXITS+" виходів зі сторінки");return}
+    warn("Ви залишили сторінку тесту на "+Math.round(ms/1000)+" с. Це зафіксовано у звіті для вчителя. Попередження "+S.c.exit+" з "+MAX_EXITS+": після "+MAX_EXITS+"-го виходу тест завершиться автоматично.")}
+});
+window.addEventListener("blur",()=>{if(active()&&!document.hidden)blurAt=Date.now()});
+window.addEventListener("focus",()=>{if(!active()||!blurAt)return;const ms=Date.now()-blurAt;blurAt=0;
+  if(ms>2000&&!document.hidden)log("blur","Вікно тесту втратило фокус ("+Math.round(ms/1000)+" с)")});
+for(const [ev,k,txt] of [["copy","copy","Спроба копіювання"],["cut","copy","Спроба вирізання"],["paste","paste","Спроба вставки"],["contextmenu","menu","Контекстне меню (правий клік)"]]){
+  document.addEventListener(ev,e=>{if(!active())return;e.preventDefault();log(k,txt)});
+}
+document.addEventListener("keydown",e=>{
+  if(!active())return;const k=e.key.toLowerCase();
+  const combo=(e.ctrlKey||e.metaKey)&&["c","v","x","a","f","p","s","u","t","n"].includes(k);
+  if(combo||k==="f12"||k==="printscreen"){e.preventDefault();log("keys","Заборонена клавіша: "+(e.ctrlKey?"Ctrl+":"")+(e.metaKey?"Cmd+":"")+e.key)}
+});
+document.addEventListener("fullscreenchange",()=>{if(active()&&!document.fullscreenElement&&S.fs){log("fs","Вихід з повноекранного режиму")}});
+$("#warnok").addEventListener("click",()=>{$("#warn").classList.add("hidden");if(S&&S.fs&&!document.fullscreenElement)enterFS()});
+
+/* ================= RESUME ================= */
+{
+  const old=load();
+  if(old&&old.start){
+    old.c=old.c||{};old.events=old.events||[];
+    const box=$("#resume");box.classList.remove("hidden");
+    const left=old.start+TOTAL_MIN*60000-Date.now();
+    if(old.done){$("#rtext").textContent="На цьому пристрої є завершений тест: "+old.name+".";$("#rgo").textContent="Переглянути результат"}
+    else if(left<=0){$("#rtext").textContent="Незавершений тест: "+old.name+". Час уже вийшов, відповіді буде зараховано.";$("#rgo").textContent="Завершити й переглянути результат"}
+    else{$("#rtext").textContent="Незавершений тест: "+old.name+". Залишилось "+fmt(left)+".";$("#rgo").textContent="Продовжити тест"}
+    $("#rgo").addEventListener("click",()=>{
+      S=old;box.classList.add("hidden");
+      if(S.done){showResult();return}
+      log("reload","Сторінку перезавантажено");
+      if(Date.now()>S.start+TOTAL_MIN*60000){finish("Час вийшов")}else{if(S.fs)enterFS();begin()}
+    });
+  }
+}
+}
+</script>
+</body>
+</html>
